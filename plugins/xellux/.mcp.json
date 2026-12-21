@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "xellux": {
+      "type": "http",
+      "url": "https://mcp.xellux.com/directory/mcp"
+    }
+  }
+}

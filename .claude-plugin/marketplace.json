@@ -1,0 +1,19 @@
+{
+  "name": "xellux",
+  "description": "Offizieller Plugin-Marktplatz von Xellux: die Xellux-App (CRM, Posteingang, Kalender, Finance und mehr) in Claude Code.",
+  "owner": {
+    "name": "Xellux",
+    "email": "support@xellux.com",
+    "url": "https://xellux.com"
+  },
+  "plugins": [
+    {
+      "name": "xellux",
+      "source": "./plugins/xellux",
+      "displayName": "Xellux",
+      "description": "Verbindet Claude Code per OAuth mit Xellux: Kunden, Posteingang, Termine, Aufgaben und Kennzahlen lesen, Änderungen als Vorschlag zur Freigabe ablegen. Mit den Skills Tagesstart und CRM-Pflege.",
+      "category": "productivity",
+      "tags": ["crm", "kalender", "posteingang", "finance", "dach", "mcp"]
+    }
+  ]
+}

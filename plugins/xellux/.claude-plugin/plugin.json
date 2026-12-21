@@ -1,0 +1,19 @@
+{
+  "name": "xellux",
+  "displayName": "Xellux",
+  "version": "1.0.0",
+  "description": "Die Xellux-App in Claude Code: Kunden, Posteingang, Termine, Aufgaben und Kennzahlen lesen und Änderungen als Vorschlag zur Freigabe in Xellux ablegen. Anmeldung mit Xellux ID per OAuth.",
+  "author": {
+    "name": "Xellux",
+    "email": "support@xellux.com",
+    "url": "https://xellux.com"
+  },
+  "homepage": "https://xellux.com",
+  "license": "MIT",
+  "keywords": ["crm", "kalender", "posteingang", "finance", "dach", "mcp"],
+  "icon": "./assets/icon.png",
+  "documentationUrl": "https://xellux.com/mcp",
+  "supportUrl": "https://xellux.com/mcp#support",
+  "privacyPolicyUrl": "https://xellux.com/privacy",
+  "termsOfServiceUrl": "https://xellux.com/terms"
+}
